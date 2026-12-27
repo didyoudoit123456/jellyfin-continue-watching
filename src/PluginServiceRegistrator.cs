@@ -25,6 +25,6 @@ public class PluginServiceRegistrator : IPluginServiceRegistrator
         serviceCollection.AddSingleton<ContinueWatchingActionFilter>();
         serviceCollection.AddHostedService<CacheInvalidationService>();
 
-        serviceCollection.Configure<MvcOptions>(options => options.Filters.AddService<ContinueWatchingActionFilter>());
+        serviceCollection.Configure<MvcOptions>(options => options.Filters.AddService<ContinueWatchingActionFilter>(1000));
     }
 }
