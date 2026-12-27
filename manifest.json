@@ -8,6 +8,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "1.1.1.0",
+        "changelog": "See the GitHub release notes.",
+        "targetAbi": "12.3.0.0",
+        "sourceUrl": "https://github.com/didyoudoit123456/jellyfin-continue-watching/releases/download/v1.1.1/Jellyfin.Plugin.ContinueWatchingPlus_1.1.1.0.zip",
+        "checksum": "7EC896617FD4F017070D0CEB54EBCECD",
+        "timestamp": "2026-12-27T13:21:44Z"
+      },
+      {
         "version": "1.1.0.0",
         "changelog": "See the GitHub release notes.",
         "targetAbi": "12.3.0.0",
